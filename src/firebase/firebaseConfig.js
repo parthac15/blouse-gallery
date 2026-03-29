@@ -1,13 +1,11 @@
-// TODO: Add your Firebase project configuration here.
-// export const firebaseConfig = { ... }
-
+// Firebase config uses environment variables for security.
 export const firebaseConfig = {
-  apiKey: 'AIzaSyC4dMZOmUYDUz68i0d2eoyawWKTu1NCklg',
-  authDomain: 'cricket-scoreboard-2edae.firebaseapp.com',
-  projectId: 'cricket-scoreboard-2edae',
-  storageBucket: 'cricket-scoreboard-2edae.firebasestorage.app',
-  messagingSenderId: '991020244440',
-  appId: '1:991020244440:web:2e419a2e8485b8a50aa6ad',
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
 }
 
 // Initialize Firebase
@@ -23,4 +21,6 @@ export const db = initializeFirestore(app, {
 })
 export const auth = getAuth(app)
 
-// Note: enableIndexedDbPersistence is deprecated; using FirestoreSettings cache API instead.
+// Notes:
+// - For local development, create .env with VITE_FIREBASE_* values
+// - In Vercel, set same key/value env vars in project settings
