@@ -13,8 +13,8 @@ const AdminDashboard = () => {
     description: '',
     isTrending: false
   })
-  const [editingId, setEditingId] = useState(null)
-  const [submitting, setSubmitting] = useState(false)
+    const [editingId, setEditingId] = useState(null)
+    const [submitting, setSubmitting] = useState(false)
 
   const categories = ['Traditional', 'Modern', 'Party Wear', 'Casual', 'Wedding']
 
@@ -113,7 +113,7 @@ const AdminDashboard = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-pink-50 via-purple-50 to-pink-100 p-4 pb-20">
+      <div className="min-h-screen bg-gradient-to-br from-pink-200 via-purple-100 to-pink-300 p-6 pb-24 animate-gradient-move">
       <div className="max-w-6xl mx-auto">
         <div className="text-center mb-8 animate-fade-in">
           <div className="text-6xl mb-4">👑</div>

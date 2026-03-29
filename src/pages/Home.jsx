@@ -4,7 +4,7 @@ import { db } from '../firebase/firebaseConfig'
 import BlouseCard from '../components/BlouseCard'
 import BlouseCardSkeleton from '../components/BlouseCardSkeleton'
 
-const Home = ({ count, setCount }) => {
+const Home = () => {
   const [blouses, setBlouses] = useState([])
   const [loading, setLoading] = useState(true)
   const [searchTerm, setSearchTerm] = useState('')
@@ -143,15 +143,7 @@ const Home = ({ count, setCount }) => {
         )}
       </section>
 
-      {/* Counter for demo */}
-      <div className="p-4 text-center pb-24">
-        <button
-          className="bg-gradient-to-r from-purple-500 to-pink-500 text-white px-6 py-3 rounded-full hover:from-purple-600 hover:to-pink-600 transition-all duration-300 transform hover:scale-105 shadow-lg font-semibold"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count} ✨
-        </button>
-      </div>
+      {/* ...no count, more space for beautiful grid... */}
     </div>
   )
 }
